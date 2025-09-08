@@ -14,3 +14,11 @@ pertemuan ke 2 pada matkut pemograman mobile diawali dengan belajar GIT
 4. 'git commit -am "pesanan saya"'
     digunakan 
 5. git log
+
+# perintah dasar linux
+'mkdir' untuk buat direktori
+'touch' untuk buat tambah 
+'cp' untuk buat salin
+'mv' untuk buat pindah
+'rm' untuk buat remove
+'ls'untuk buat 
